@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Art Création, Site sur la création de jeux indépendant.</title>
+    <!-- Style bootstrap distant (cdn) minifié -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- notre style -->
+    <link rel="stylesheet" href="./css/syle-custom.css">
+</head>
+<body>
+    <!-- header a 100% -->
+    <header class="container-fluid fixed-top bg-light">
+        <!-- contenu centré -->
+        <div class="container">
+            <!-- debut navbar -->
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <div class="container-fluid">
+                    <!-- nom du site -->
+                    <a class="navbar-brand fs-1" href="index.html">Game Art Création</a>
+                    <!-- boutton du menu burger (disparait pour desktop) -->
+                    <button class="navbar-toggler gac_btn-toggler-menu" type="button" data-bs-toggle="collapse" data-bs-target="#menu-global">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <!-- conteneur rétractable sur tablette et mobile contenant les liens du menu -->
+                    <div class="collapse navbar-collapse mb-2 mg-lg-0" id="menu-global">
+                        <!-- menu classique -->
+                        <ul class="navbar-nav mx-auto text-center">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Accueil</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Articles</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Categorie</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">A propos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Contact</a>
+                            </li>
+                        </ul>
+                        <!-- menu social -->
+                         <ul class="navbar-nav gac_social-menu-header d-flex flex-row justify-content-center">
+                            <li class="nav-item">
+                                <a href="#">
+                                    <img class="img-fluid" src="./assets/icon/ico_facebook-round-grey.svg" alt="Facebook">
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    <img class="img-fluid" src="./assets/icon/ico_twitter-round-grey.svg" alt="X (Twitter)">
+                                </a>
+                                </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    <img class="img-fluid" src="./assets/icon/ico_instagram-round-grey.svg" alt="Intagram">
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    <img class="img-fluid" src="./assets/icon/ico_pinterest-round-grey.svg" alt="Pinterst">
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#">
+                                    <img class="img-fluid" src="./assets/icon/ico_linkedin-round-grey.svg" alt="Linkedin">
+                                </a>
+                            </li>
+                         </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <!-- debut du carousel bootstrap -->
+        <section id="carousel" class="carousel slide d-none d-md-block" data-bs-ride="carousel">
+            <!-- carousel puces de navigation -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" aria-label="slide 1" aria-current="true" class="active"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="1" aria-label="slide 2"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="2" aria-label="slide 3"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="3" aria-label="slide 4"></button>
+            </div>
+            <!-- elements conteneurs des images -->
+            <div class="carousel-inner">
+                <!-- element 1 -->
+                <div class="carousel-item active">
+                    <!-- image dans le carousel -->
+                    <picture class="d-flex w-100">
+                        <source srcset="./assets/img/slider/LoL.jpg" media="(min-width:1280px)">
+                        <source srcset="./assets/img/slider/middleTab/LoL.jpg" media="(min-width:768px)">
+                        <img class="d-block w-100" src="./assets/img/slider/miniMob/LoL.jpg" alt="">
+                    </picture>
+                    <!-- texte incrusté par dessus l'image -->
+                    <div class="carousel-caption d-flex flex-column text-start w-50">
+                        <h2>Game Création : Design Environemental</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Necessitatibus, iure ipsum numquam excepturi minus nisi vitae atque magni totam delectus.</p>
+                    </div>
+                </div>
+                <!-- element 2 -->
+                 <div class="carousel-item">
+                    <!-- image dans le carousel -->
+                    <picture class="d-flex w-100">
+                        <source srcset="./assets/img/slider/yourname.jpg" media="(min-width:1280px)">
+                        <source srcset="./assets/img/slider/middleTab/yourname.jpg" media="(min-width:768px)">
+                        <img class="d-block w-100" src="./assets/img/slider/miniMob/yourname.jpg" alt="">
+                    </picture>
+                    <!-- texte incrusté par dessus l'image -->
+                    <div class="carousel-caption d-flex flex-column text-start w-50">
+                        <h2>Game Création : PixelArt, Artistique conception</h2>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores quidem quasi recusandae temporibus dolorem porro nihil, vel exercitationem.</p>
+                    </div>
+                </div>
+                <!-- element 3 -->
+                 <div class="carousel-item">
+                    <!-- image dans le carousel -->
+                    <picture class="d-flex w-100">
+                         <source srcset="./assets/img/slider/Vongola_Family.jpg" media="(min-width:1280px)">
+                        <source srcset="./assets/img/slider/middleTab/Vongola_Family.jpg" media="(min-width:768px)">
+                        <img class="d-block w-100" src="./assets/img/slider/miniMob/Vongola_Family.jpg" alt="">
+                    </picture>
+                    <!-- texte incrusté par dessus l'image -->
+                    <div class="carousel-caption d-flex flex-column text-start w-50">
+                        <h2>Game Création : Art et Level Design</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Beatae sequi voluptatem blanditiis, aliquam hic dolore.</p>
+                    </div>
+                </div>
+                <!-- element 4 -->
+                <div class="carousel-item">
+                    <!-- image dans le carousel -->
+                    <picture class="d-flex w-100">
+                        <source srcset="./assets/img/slider/Lakers.jpg" media="(min-width:1280px)">
+                        <source srcset="./assets/img/slider/middleTab/Lakers.jpg" media="(min-width:768px)">
+                        <img class="d-block w-100" src="./assets/img/slider/miniMob/Lakers.jpg" alt="">
+                    </picture>
+                    <!-- texte incrusté par dessus l'image -->
+                    <div class="carousel-caption d-flex flex-column text-start w-50">
+                        <h2>Game Création : Conception Props</h2>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Velit perferendis repellendus nam incidunt maxime dicta provident.</p>
+                    </div>
+                </div>
+            </div>
+            <button type="button" class="carousel-control-prev" data-bs-target="#carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Prev</span>
+            </button>
+            <button type="button" class="carousel-control-next" data-bs-target="#carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </section>
+        <section class="row pt-lg-5 mt-lg-5">
+            <div class="col-md-5">
+                <article class="d-flex flex-column">
+                    <header>
+                        <figure class="figure d-block">
+                            <picture class="d-block">
+                                <source srcset="./assets/img/environnement/Final-fantasy-wallpapers.jpg" media="(min-width:1280px)">
+                                <source srcset="./assets/img/environnement/middle/Final-fantasy-wallpapers.jpg" media="(min-width:768px)">
+                                <img class="img-fluid figure-img w-100" src="./assets/img/environnement/mini/Final-fantasy-wallpapers.jpg">
+                            </picture>
+                        </figure>
+                        <time datetime="2022-05-07">Lorem Ipsum - Jul 5 2022</time>
+                        <h2 class="fw-normal">Lorem ipsum dolor sit amet, consectetur adipisicing.</h2>
+                    </header>
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus molestiae fuga, totam dolorem nesciunt quaerat animi possimus soluta suscipit repellendus placeat qui facilis voluptatum porro at dolores vel temporibus ratione?</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas magni fuga veritatis nisi ad facilis ipsa, qui ex officiis pariatur aperiam iusto esse provident libero!</p>
+                    </div>
+                    <footer class="d-flex">
+                        <img class="gac_avatar-auteur-img" src="./assets/avatar/naruto.jpg" alt="nom de l'auteur de l'article">
+                        <p class="m-0 ms-3 mt-2 gac_auteur">Nom de l'auteur</p>
+                    </footer>
+                </article>
+            </div>
+            <div class="col-md-2">
+                <article class="mb-5">
+                    <figure class="figure d-block">
+                        <picture class="d-block">
+                            <source srcset="assets/img/environnement/seoul.jpg" media="(min-width:1280px)">
+                            <source srcset="assets/img/environnement/middle/seoul.jpg" media="(min-width:768px)">
+                            <img class="img-fluid figure-img w-100" src="assets/img/environnement/mini/seoul.jpg">
+                        </picture>
+                    </figure>
+                    <time datetime="2025-07-31">31 juillet 2025</time>
+                    <h3 class="fw-normal">Lorem, ipsum dolor sit amet.</h3>
+                </article>
+                 <article class="mb-5">
+                    <figure class="figure d-block">
+                        <picture class="d-block">
+                            <source srcset="assets/img/environnement/SeoulTower.jpg" media="(min-width:1280px)">
+                            <source srcset="assets/img/environnement/middle/SeoulTower.jpg" media="(min-width:768px)">
+                            <img class="img-fluid figure-img w-100" src="assets/img/environnement/mini/SeoulTower.jpg">
+                        </picture>
+                    </figure>
+                    <time datetime="2025-07-31">31 juillet 2025</time>
+                    <h3 class="fw-normal">Lorem, ipsum dolor sit amet.</h3>
+                </article>
+            </div>
+            <div class="col-md-2">
+                <article class="mb-5">
+                    <figure class="figure d-block">
+                        <picture class="d-block">
+                            <source srcset="assets/img/environnement/final-fantasy-XIV.jpg" media="(min-width:1280px)">
+                            <source srcset="assets/img/environnement/middle/final-fantasy-XIV.jpg" media="(min-width:768px)">
+                            <img class="img-fluid figure-img w-100" src="assets/img/environnement/mini/final-fantasy-XIV.jpg">
+                        </picture>
+                    </figure>
+                    <time datetime="2025-07-31">31 juillet 2025</time>
+                    <h3 class="fw-normal">Lorem, ipsum dolor sit amet.</h3>
+                </article>
+                 <article class="mb-5">
+                    <figure class="figure d-block">
+                        <picture class="d-block">
+                            <source srcset="assets/img/environnement/onePiece.jpg" media="(min-width:1280px)">
+                            <source srcset="assets/img/environnement/middle/onePiece.jpg" media="(min-width:768px)">
+                            <img class="img-fluid figure-img w-100" src="assets/img/environnement/mini/onePiece.jpg">
+                        </picture>
+                    </figure>
+                    <time datetime="2025-07-31">31 juillet 2025</time>
+                    <h3 class="fw-normal">Lorem, ipsum dolor sit amet.</h3>
+                </article>
+            </div>
+            <div class="col-md-3 border gx-5">
+                <h2 class="p-3">Lorem ipsum</h2>
+                <div class="p-4 border-top">
+                    <h3 class="fw-normal h4">Lorem ipsum dolor sit.</h3>
+                    <p class="gac_auteur">Nom Prenom</p>
+                </div>
+                <div class="p-4 border-top">
+                    <h3 class="fw-normal h4">Lorem ipsum dolor sit.</h3>
+                    <p class="gac_auteur">Nom Prenom</p>
+                </div>
+                <div class="p-4 border-top">
+                    <h3 class="fw-normal h4">Lorem ipsum dolor sit.</h3>
+                    <p class="gac_auteur">Nom Prenom</p>
+                </div>
+                <div class="p-4 border-top">
+                    <h3 class="fw-normal h4">Lorem ipsum dolor sit.</h3>
+                    <p class="gac_auteur">Nom Prenom</p>
+                </div>
+                <div class="p-4 border-top">
+                    <h3 class="fw-normal h4">Lorem ipsum dolor sit.</h3>
+                    <p class="gac_auteur">Nom Prenom</p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="row py-5">
+                <div class="col">
+                    <h2 class="pb-4 gac_border-title">Art Designe : Props</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-9">
+                    <article class="row mb-5">
+                        <figure class="col-md-7">
+                            <picture class="d-block">
+                                <source srcset="./assets/img/environnement/final-fantasy-XIV.jpg" media="(min-width:1280px)">
+                                <source srcset="./assets/img/environnement/middle/final-fantasy-XIV.jpg" media="(min-width:768px)">
+                                <img class="img-fluid w-100" src="./assets/img/environnement/mini/final-fantasy-XIV.jpg">
+                            </picture>
+                        </figure>
+                        <div class="col-md-5">
+                            <header>
+                                <time datetime="2025-02-03">Lorem ipsum - 2 février 2025</time>
+                                <h2 class="fw-normal py-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h2>
+                            </header>
+                            <p><strong>Lorem ipsum dolor</strong> sit amet, consectetur adipisicing elit. Voluptatibus error adipisci molestiae fugiat ipsa dolorum, velit nesciunt! Atque, animi. Omnis explicabo, distinctio facere beatae vitae quia commodi neque expedita minima?</p>
+                            <footer class="d-flex">
+                                <img class="gac_avatar-auteur-img" src="./assets/avatar/frieren.jpg" alt="Nom de l'auteur">
+                                <p class="m-0 ms-3 mt-2 gac_auteur">Nom de l'auteur</p>
+                            </footer>
+                        </div>
+                    </article>
+                    <article class="row mb-5">
+                        <figure class="col-md-7">
+                            <picture class="d-block">
+                                <source srcset="./assets/img/environnement/onePiece.jpg" media="(min-width:1280px)">
+                                <source srcset="./assets/img/environnement/middle/onePiece.jpg" media="(min-width:768px)">
+                                <img class="img-fluid w-100" src="./assets/img/environnement/mini/onePiece.jpg">
+                            </picture>
+                        </figure>
+                        <div class="col-md-5">
+                            <header>
+                                <time datetime="2024-03-04">Lorem ipsum - 4 Mars 2024</time>
+                                <h2 class="fw-normal py-3">Lorem ipsum dolor sit amet, consectetur.</h2>
+                            </header>
+                            <p>Lorem ipsum dolor sit amet,<strong> consectetur</strong> adipisicing elit. Voluptatibus error adipisci molestiae fugiat ipsa dolorum</p>
+                            <p>distinctio facere beatae <strong>vitae quia commodi neque</strong> expedita minima?</p>
+                            <footer class="d-flex">
+                                <img class="gac_avatar-auteur-img" src="./assets/avatar/cloud.jpg" alt="Nom de l'auteur">
+                                <p class="m-0 ms-3 mt-2 gac_auteur">Nom de l'auteur</p>
+                            </footer>
+                        </div>
+                    </article>
+                </div>
+                <aside class="col-md-3 gx-5 gx-md-0">
+                    <div class="border-bottom mb-4">
+                        <time datetime="2024-06-10">Lorem ipsum - 10 juin 2024</time>
+                        <h3 class="fw-normal py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="pb-1 gac_auteur">Nom Prénom</p>
+                    </div>
+                    <div class="border-bottom mb-4">
+                        <time datetime="2024-06-10">Lorem ipsum - 10 juin 2024</time>
+                        <h3 class="fw-normal py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="pb-1 gac_auteur">Nom Prénom</p>
+                    </div>
+                    <div class="border-bottom mb-4">
+                        <time datetime="2024-06-10">Lorem ipsum - 10 juin 2024</time>
+                        <h3 class="fw-normal py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="pb-1 gac_auteur">Nom Prénom</p>
+                    </div>
+                    <div class="border-bottom mb-4">
+                        <time datetime="2024-06-10">Lorem ipsum - 10 juin 2024</time>
+                        <h3 class="fw-normal py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="pb-1 gac_auteur">Nom Prénom</p>
+                    </div>
+                    <div class="border-bottom mb-4">
+                        <time datetime="2024-06-10">Lorem ipsum - 10 juin 2024</time>
+                        <h3 class="fw-normal py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="pb-1 gac_auteur">Nom Prénom</p>
+                    </div>
+                    <div class="border-bottom mb-4">
+                        <time datetime="2024-06-10">Lorem ipsum - 10 juin 2024</time>
+                        <h3 class="fw-normal py-2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+                        <p class="pb-1 gac_auteur">Nom Prénom</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+        <section>
+            <!--  titre de la section -->
+            <div class="row py-5">
+                <div class="col">
+                    <h2 class="pb-4 gac_border-title">Articles</h2>
+                </div>
+            </div>
+            <div class="row">
+                <!-- articles sur 2 colonnes et aside -->
+                <div class="col-md-8">
+                    <!-- les articles c/c par 2 -->
+                    <div class="row">
+                        <div class="col-md-6">
+                            <article class="mb-4 shadow">
+                                <figure class="d-flex m-0 position-relative">
+                                    <picture class="z-1 d-block w-100">
+                                        <source srcset="./assets/img/environnement/Final-fantasy-wallpapers.jpg" media="(min-width:1280px)">
+                                        <source srcset="./assets/img/environnement/middle/Final-fantasy-wallpapers.jpg" media="(min-width:768px)">
+                                        <img class="img-fluid w-100" src="./assets/img/environnement/mini/Final-fantasy-wallpapers.jpg">
+                                    </picture>
+                                    <p class="gac_picture-date">31 juillet</p>
+                                </figure>
+                                <div class="d-flex flex-column p-4">
+                                    <header>
+                                        <h3 class="fw-normal">Lorem ipsum dolor sit amet, consectetur adipisicing.</h3>
+                                        <div class="py-3 gac_article-content-links">
+                                            <a href="#">
+                                                <i class="bi bi-person"></i>
+                                                <span>Nom Auteur</span>
+                                            </a>
+                                            <span>/</span>
+                                            <a href="#">
+                                                <i class="bi bi-folder2"></i>
+                                                <span>Theme article</span>
+                                            </a>
+                                        </div>
+                                    </header>
+                                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere porro iusto est repellendus aliquid a.</p>
+                                    <hr>
+                                    <footer class="gac_article-content-links">
+                                        <a class="stretched-link" href="#">
+                                            <span class="pe-2">Lire Plus</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </footer>
+                                </div>
+                            </article>
+                            <article class="mb-4 shadow">
+                                <figure class="d-flex m-0 position-relative">
+                                    <picture class="z-1 d-block w-100">
+                                        <source srcset="./assets/img/environnement/SeoulTower.jpg" media="(min-width:1280px)">
+                                        <source srcset="./assets/img/environnement/middle/SeoulTower.jpg" media="(min-width:768px)">
+                                        <img class="img-fluid w-100" src="./assets/img/environnement/mini/SeoulTower.jpg">
+                                    </picture>
+                                    <p class="gac_picture-date">31 juillet</p>
+                                </figure>
+                                <div class="d-flex flex-column p-4">
+                                    <header>
+                                        <h3 class="fw-normal">Lorem ipsum dolor sit amet, consectetur adipisicing.</h3>
+                                        <div class="py-3 gac_article-content-links">
+                                            <a href="#">
+                                                <i class="bi bi-person"></i>
+                                                <span>Nom Auteur</span>
+                                            </a>
+                                            <span>/</span>
+                                            <a href="#">
+                                                <i class="bi bi-folder2"></i>
+                                                <span>Theme article</span>
+                                            </a>
+                                        </div>
+                                    </header>
+                                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere porro iusto est repellendus aliquid a.</p>
+                                    <hr>
+                                    <footer class="gac_article-content-links">
+                                        <a class="stretched-link" href="#">
+                                            <span class="pe-2">Lire Plus</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </footer>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-md-6">
+                            <article class="mb-4 shadow">
+                                <figure class="d-flex m-0 position-relative">
+                                    <picture class="z-1 d-block w-100">
+                                        <source srcset="./assets/img/environnement/seoul.jpg" media="(min-width:1280px)">
+                                        <source srcset="./assets/img/environnement/middle/seoul.jpg" media="(min-width:768px)">
+                                        <img class="img-fluid w-100" src="./assets/img/environnement/mini/seoul.jpg">
+                                    </picture>
+                                    <p class="gac_picture-date">31 juillet</p>
+                                </figure>
+                                <div class="d-flex flex-column p-4">
+                                    <header>
+                                        <h3 class="fw-normal">Lorem ipsum dolor sit amet, consectetur adipisicing.</h3>
+                                        <div class="py-3 gac_article-content-links">
+                                            <a href="#">
+                                                <i class="bi bi-person"></i>
+                                                <span>Nom Auteur</span>
+                                            </a>
+                                            <span>/</span>
+                                            <a href="#">
+                                                <i class="bi bi-folder2"></i>
+                                                <span>Theme article</span>
+                                            </a>
+                                        </div>
+                                    </header>
+                                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere porro iusto est repellendus aliquid a.</p>
+                                    <hr>
+                                    <footer class="gac_article-content-links">
+                                        <a class="stretched-link" href="#">
+                                            <span class="pe-2">Lire Plus</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </footer>
+                                </div>
+                            </article>
+                            <article class="mb-4 shadow">
+                                <figure class="d-flex m-0 position-relative">
+                                    <picture class="z-1 d-block w-100">
+                                        <source srcset="./assets/img/environnement/final-fantasy-XIV.jpg" media="(min-width:1280px)">
+                                        <source srcset="./assets/img/environnement/middle/final-fantasy-XIV.jpg" media="(min-width:768px)">
+                                        <img class="img-fluid w-100" src="./assets/img/environnement/mini/final-fantasy-XIV.jpg">
+                                    </picture>
+                                    <p class="gac_picture-date">31 juillet</p>
+                                </figure>
+                                <div class="d-flex flex-column p-4">
+                                    <header>
+                                        <h3 class="fw-normal">Lorem ipsum dolor sit amet, consectetur adipisicing.</h3>
+                                        <div class="py-3 gac_article-content-links">
+                                            <a href="#">
+                                                <i class="bi bi-person"></i>
+                                                <span>Nom Auteur</span>
+                                            </a>
+                                            <span>/</span>
+                                            <a href="#">
+                                                <i class="bi bi-folder2"></i>
+                                                <span>Theme article</span>
+                                            </a>
+                                        </div>
+                                    </header>
+                                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere porro iusto est repellendus aliquid a.</p>
+                                    <hr>
+                                    <footer class="gac_article-content-links">
+                                        <a class="stretched-link" href="#">
+                                            <span class="pe-2">Lire Plus</span>
+                                            <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </footer>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col d-flex justify-content-center">
+                            <ul class="pagination gac_pagination">
+                                <li class="page-item">
+                                    <a class="page-link" href="#" aria-label="previous">
+                                        <i class="bi bi-chevron-left"></i>
+                                    </a>
+                                </li>
+                                <li class="page-item"><a href="#" class="page-link">1</a></li>
+                                <li class="page-item"><a href="#" class="page-link">2</a></li>
+                                <li class="page-item"><a href="#" class="page-link">3</a></li>
+                                <li class="page-item"><a href="#" class="page-link">4</a></li>
+                                <li class="page-item"><a href="#" class="page-link">...</a></li>
+                                <li class="page-item"><a href="#" class="page-link">10</a></li>
+                                <li class="page-item">
+                                    <a class="page-link" href="#" aria-label="next">
+                                        <i class="bi bi-chevron-right"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <aside class="col-md-4 gx-5">
+                    <div class="bg-light border rounded p-3 mb-5">
+                        <h4 class="gac_acide-title-border fw-normal">Rechercher</h4>
+                        <form action="index.htm" method="post">
+                            <input class="form-control my-4 rounded" type="search" placeholder="Rechercher">
+                        </form>
+                    </div>
+                    <div class="bg-light border rounded p-3">
+                         <h4 class="gac_acide-title-border mb-5">Posts Recents</h4>
+                         <div class="d-flex">
+                            <figure class="w-50 pe-3">
+                                <img class="img-fluid" src="assets/avatar/naruto.jpg">
+                            </figure>
+                            <div>
+                                <p class="fw-bold">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <time class="fst-italic" datetime="2024-05-07">Date : 5 2024</time>
+                            </div>
+                         </div>
+                         <div class="d-flex">
+                            <figure class="w-50 pe-3">
+                                <img class="img-fluid" src="assets/avatar/naruto.jpg">
+                            </figure>
+                            <div>
+                                <p class="fw-bold">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <time class="fst-italic" datetime="2024-05-07">Date : 5 2024</time>
+                            </div>
+                         </div>
+                         <div class="d-flex">
+                            <figure class="w-50 pe-3">
+                                <img class="img-fluid" src="assets/avatar/frieren.jpg">
+                            </figure>
+                            <div>
+                                <p class="fw-bold">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <time class="fst-italic" datetime="2024-05-07">Date : 5 2024</time>
+                            </div>
+                         </div>
+                         <div class="d-flex">
+                            <figure class="w-50 pe-3">
+                                <img class="img-fluid" src="assets/avatar/cloud.jpg">
+                            </figure>
+                            <div>
+                                <p class="fw-bold">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                                <time class="fst-italic" datetime="2024-05-07">Date : 5 2024</time>
+                            </div>
+                         </div>
+                    </div>
+
+                </aside>
+            </div>
+        </section>
+    </main>
+    <footer class="container-fluid">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <h2>Game Art Création</h2>
+                </div> 
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <ul>
+                        <li>21 rue de la boustifaille</li>
+                        <li>66600 Baldure</li>
+                        <li>Mitan occidentale</li>
+                    </ul>
+                    <ul>
+                        <li>Phone : +9 01 02 03 04 05</li>
+                        <li>Email : grurk.moork@bald.com</li>
+                    </ul>
+                    <ul>
+                        <li><a href="#"><img src="./assets/icon/ico_twitter-round-white.svg"></a></li>
+                        <li><a href="#"><img src="./assets/icon/ico_facebook-round-white.svg"></a></li>
+                        <li><a href="#"><img src="./assets/icon/ico_instagram-round-white.svg"></a></li>
+                        <li><a href="#"><img src="./assets/icon/ico_linkedin-round-white.svg"></a></li>
+                        <li><a href="#"><img src="./assets/icon/ico_pinterest-round-white.svg"></a></li>
+                    </ul>
+                </div>
+                <div class="col-md-8">
+                    <div class="row">
+                        <div class="col-6 col-md-3">
+                            <h4>Plan du site</h4>
+                            <ul>
+                                <li>Accueil</li>
+                                <li>Apropos </li>
+                                <li>Articles</li>
+                                <li>Blog</li>
+                                <li>Categorie</li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h4>Nos Services</h4>
+                            <ul class="list-unstyled">
+                                <li>Game conception</li>
+                                <li>Edition</li>
+                                <li>Product Management</li>
+                                <li>Marketing</li>
+                                <li>Support</li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h4>Hic solutasetp</h4>
+                            <ul>
+                                <li>Molestiae accusamus iure</li>
+                                <li>Excepturi dignissimos </li>
+                                <li>Suscipit distinctio</li>
+                                <li>Dilecta</li>
+                                <li>Sit quas consectetur</li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h4>Nobis illum</h4>
+                            <ul>
+                                <li>Ipsam</li>
+                                <li>Laudantium dolorum</li>
+                                <li>Dinera</li>
+                                <li>Trodelas</li>
+                                <li>Flexo</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <hr>
+                    <p>© Copyright Game Art Création Tout droits reservés</p>
+                    <p>Fait avec bootstrap</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+<!-- Javascript bootstrap sur cdn -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</html>
